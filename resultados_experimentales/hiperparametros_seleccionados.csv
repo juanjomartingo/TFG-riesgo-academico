@@ -1,0 +1,226 @@
+﻿Escenario;Modelo;Partición externa;clasificador__C;clasificador__penalty;clasificador__criterion;clasificador__max_depth;clasificador__min_samples_leaf;clasificador__n_estimators;clasificador__learning_rate
+S0;Regresión logística;1;10,0;l2;;;;;
+S0;Regresión logística;2;10,0;l1;;;;;
+S0;Regresión logística;3;100,0;l2;;;;;
+S0;Regresión logística;4;10,0;l2;;;;;
+S0;Regresión logística;5;1,0;l2;;;;;
+S0;Regresión logística;6;1,0;l2;;;;;
+S0;Regresión logística;7;1,0;l2;;;;;
+S0;Regresión logística;8;1,0;l2;;;;;
+S0;Regresión logística;9;10,0;l1;;;;;
+S0;Regresión logística;10;0,1;l1;;;;;
+S0;Regresión logística;11;100,0;l1;;;;;
+S0;Regresión logística;12;10,0;l2;;;;;
+S0;Regresión logística;13;10,0;l1;;;;;
+S0;Regresión logística;14;10,0;l2;;;;;
+S0;Regresión logística;15;1,0;l2;;;;;
+S0;Árbol de decisión;1;;;entropy;10,0;1,0;;
+S0;Árbol de decisión;2;;;gini;;1,0;;
+S0;Árbol de decisión;3;;;gini;;5,0;;
+S0;Árbol de decisión;4;;;gini;10,0;1,0;;
+S0;Árbol de decisión;5;;;gini;;1,0;;
+S0;Árbol de decisión;6;;;gini;10,0;1,0;;
+S0;Árbol de decisión;7;;;entropy;;1,0;;
+S0;Árbol de decisión;8;;;entropy;;5,0;;
+S0;Árbol de decisión;9;;;gini;;1,0;;
+S0;Árbol de decisión;10;;;gini;3,0;10,0;;
+S0;Árbol de decisión;11;;;gini;;1,0;;
+S0;Árbol de decisión;12;;;gini;10,0;5,0;;
+S0;Árbol de decisión;13;;;gini;;1,0;;
+S0;Árbol de decisión;14;;;gini;3,0;1,0;;
+S0;Árbol de decisión;15;;;entropy;10,0;1,0;;
+S0;Random Forest;1;;;;10,0;1,0;200,0;
+S0;Random Forest;2;;;;;1,0;200,0;
+S0;Random Forest;3;;;;10,0;1,0;100,0;
+S0;Random Forest;4;;;;10,0;1,0;100,0;
+S0;Random Forest;5;;;;;1,0;200,0;
+S0;Random Forest;6;;;;10,0;1,0;200,0;
+S0;Random Forest;7;;;;10,0;1,0;200,0;
+S0;Random Forest;8;;;;;1,0;200,0;
+S0;Random Forest;9;;;;10,0;1,0;200,0;
+S0;Random Forest;10;;;;;1,0;200,0;
+S0;Random Forest;11;;;;10,0;1,0;100,0;
+S0;Random Forest;12;;;;10,0;1,0;200,0;
+S0;Random Forest;13;;;;;1,0;100,0;
+S0;Random Forest;14;;;;;1,0;100,0;
+S0;Random Forest;15;;;;;1,0;100,0;
+S0;Gradient Boosting;1;;;;3,0;;100,0;0,1
+S0;Gradient Boosting;2;;;;3,0;;100,0;0,1
+S0;Gradient Boosting;3;;;;1,0;;100,0;0,1
+S0;Gradient Boosting;4;;;;2,0;;100,0;0,1
+S0;Gradient Boosting;5;;;;3,0;;50,0;0,1
+S0;Gradient Boosting;6;;;;2,0;;50,0;0,05
+S0;Gradient Boosting;7;;;;2,0;;100,0;0,1
+S0;Gradient Boosting;8;;;;2,0;;50,0;0,1
+S0;Gradient Boosting;9;;;;3,0;;50,0;0,05
+S0;Gradient Boosting;10;;;;3,0;;100,0;0,1
+S0;Gradient Boosting;11;;;;3,0;;50,0;0,1
+S0;Gradient Boosting;12;;;;2,0;;100,0;0,05
+S0;Gradient Boosting;13;;;;3,0;;50,0;0,1
+S0;Gradient Boosting;14;;;;3,0;;100,0;0,05
+S0;Gradient Boosting;15;;;;2,0;;100,0;0,1
+S0;XGBoost;1;;;;6,0;;100,0;0,1
+S0;XGBoost;2;;;;3,0;;100,0;0,05
+S0;XGBoost;3;;;;2,0;;50,0;0,1
+S0;XGBoost;4;;;;6,0;;100,0;0,1
+S0;XGBoost;5;;;;2,0;;50,0;0,05
+S0;XGBoost;6;;;;3,0;;50,0;0,1
+S0;XGBoost;7;;;;6,0;;50,0;0,1
+S0;XGBoost;8;;;;6,0;;50,0;0,1
+S0;XGBoost;9;;;;3,0;;100,0;0,1
+S0;XGBoost;10;;;;2,0;;50,0;0,1
+S0;XGBoost;11;;;;6,0;;100,0;0,1
+S0;XGBoost;12;;;;2,0;;100,0;0,1
+S0;XGBoost;13;;;;6,0;;50,0;0,1
+S0;XGBoost;14;;;;6,0;;100,0;0,1
+S0;XGBoost;15;;;;6,0;;50,0;0,1
+S1;Regresión logística;1;0,1;l1;;;;;
+S1;Regresión logística;2;0,1;l1;;;;;
+S1;Regresión logística;3;0,1;l1;;;;;
+S1;Regresión logística;4;0,1;l1;;;;;
+S1;Regresión logística;5;0,1;l1;;;;;
+S1;Regresión logística;6;0,1;l1;;;;;
+S1;Regresión logística;7;0,1;l1;;;;;
+S1;Regresión logística;8;0,1;l1;;;;;
+S1;Regresión logística;9;1,0;l1;;;;;
+S1;Regresión logística;10;0,1;l1;;;;;
+S1;Regresión logística;11;0,1;l1;;;;;
+S1;Regresión logística;12;0,1;l1;;;;;
+S1;Regresión logística;13;0,1;l1;;;;;
+S1;Regresión logística;14;0,1;l1;;;;;
+S1;Regresión logística;15;0,1;l1;;;;;
+S1;Árbol de decisión;1;;;gini;5,0;5,0;;
+S1;Árbol de decisión;2;;;gini;10,0;10,0;;
+S1;Árbol de decisión;3;;;gini;3,0;1,0;;
+S1;Árbol de decisión;4;;;gini;5,0;10,0;;
+S1;Árbol de decisión;5;;;entropy;5,0;10,0;;
+S1;Árbol de decisión;6;;;entropy;3,0;5,0;;
+S1;Árbol de decisión;7;;;gini;3,0;10,0;;
+S1;Árbol de decisión;8;;;gini;5,0;10,0;;
+S1;Árbol de decisión;9;;;gini;5,0;10,0;;
+S1;Árbol de decisión;10;;;gini;5,0;10,0;;
+S1;Árbol de decisión;11;;;entropy;3,0;10,0;;
+S1;Árbol de decisión;12;;;entropy;3,0;10,0;;
+S1;Árbol de decisión;13;;;entropy;5,0;10,0;;
+S1;Árbol de decisión;14;;;gini;3,0;10,0;;
+S1;Árbol de decisión;15;;;entropy;3,0;10,0;;
+S1;Random Forest;1;;;;;1,0;200,0;
+S1;Random Forest;2;;;;;1,0;100,0;
+S1;Random Forest;3;;;;10,0;1,0;100,0;
+S1;Random Forest;4;;;;10,0;1,0;200,0;
+S1;Random Forest;5;;;;;1,0;100,0;
+S1;Random Forest;6;;;;;1,0;100,0;
+S1;Random Forest;7;;;;;1,0;200,0;
+S1;Random Forest;8;;;;10,0;1,0;100,0;
+S1;Random Forest;9;;;;;1,0;100,0;
+S1;Random Forest;10;;;;;1,0;100,0;
+S1;Random Forest;11;;;;10,0;1,0;100,0;
+S1;Random Forest;12;;;;;1,0;100,0;
+S1;Random Forest;13;;;;10,0;1,0;100,0;
+S1;Random Forest;14;;;;10,0;5,0;100,0;
+S1;Random Forest;15;;;;;1,0;200,0;
+S1;Gradient Boosting;1;;;;1,0;;50,0;0,05
+S1;Gradient Boosting;2;;;;1,0;;100,0;0,1
+S1;Gradient Boosting;3;;;;1,0;;50,0;0,05
+S1;Gradient Boosting;4;;;;3,0;;100,0;0,1
+S1;Gradient Boosting;5;;;;3,0;;100,0;0,1
+S1;Gradient Boosting;6;;;;1,0;;50,0;0,05
+S1;Gradient Boosting;7;;;;1,0;;50,0;0,05
+S1;Gradient Boosting;8;;;;1,0;;50,0;0,1
+S1;Gradient Boosting;9;;;;2,0;;50,0;0,05
+S1;Gradient Boosting;10;;;;2,0;;50,0;0,05
+S1;Gradient Boosting;11;;;;1,0;;50,0;0,05
+S1;Gradient Boosting;12;;;;2,0;;50,0;0,05
+S1;Gradient Boosting;13;;;;1,0;;50,0;0,05
+S1;Gradient Boosting;14;;;;3,0;;50,0;0,05
+S1;Gradient Boosting;15;;;;1,0;;50,0;0,05
+S1;XGBoost;1;;;;2,0;;50,0;0,1
+S1;XGBoost;2;;;;2,0;;100,0;0,05
+S1;XGBoost;3;;;;2,0;;50,0;0,1
+S1;XGBoost;4;;;;6,0;;100,0;0,05
+S1;XGBoost;5;;;;3,0;;50,0;0,05
+S1;XGBoost;6;;;;2,0;;50,0;0,05
+S1;XGBoost;7;;;;2,0;;50,0;0,05
+S1;XGBoost;8;;;;2,0;;50,0;0,05
+S1;XGBoost;9;;;;2,0;;50,0;0,1
+S1;XGBoost;10;;;;3,0;;50,0;0,05
+S1;XGBoost;11;;;;2,0;;50,0;0,05
+S1;XGBoost;12;;;;2,0;;50,0;0,05
+S1;XGBoost;13;;;;6,0;;50,0;0,1
+S1;XGBoost;14;;;;3,0;;50,0;0,05
+S1;XGBoost;15;;;;2,0;;50,0;0,05
+S2;Regresión logística;1;1,0;l1;;;;;
+S2;Regresión logística;2;0,1;l1;;;;;
+S2;Regresión logística;3;0,1;l1;;;;;
+S2;Regresión logística;4;0,1;l1;;;;;
+S2;Regresión logística;5;0,1;l1;;;;;
+S2;Regresión logística;6;0,1;l1;;;;;
+S2;Regresión logística;7;0,1;l1;;;;;
+S2;Regresión logística;8;0,1;l1;;;;;
+S2;Regresión logística;9;0,1;l1;;;;;
+S2;Regresión logística;10;0,1;l1;;;;;
+S2;Regresión logística;11;0,1;l1;;;;;
+S2;Regresión logística;12;0,1;l1;;;;;
+S2;Regresión logística;13;10,0;l1;;;;;
+S2;Regresión logística;14;0,1;l1;;;;;
+S2;Regresión logística;15;0,1;l1;;;;;
+S2;Árbol de decisión;1;;;entropy;3,0;5,0;;
+S2;Árbol de decisión;2;;;entropy;3,0;5,0;;
+S2;Árbol de decisión;3;;;entropy;3,0;5,0;;
+S2;Árbol de decisión;4;;;gini;5,0;1,0;;
+S2;Árbol de decisión;5;;;entropy;5,0;5,0;;
+S2;Árbol de decisión;6;;;gini;3,0;10,0;;
+S2;Árbol de decisión;7;;;entropy;3,0;5,0;;
+S2;Árbol de decisión;8;;;gini;3,0;5,0;;
+S2;Árbol de decisión;9;;;gini;5,0;10,0;;
+S2;Árbol de decisión;10;;;gini;3,0;10,0;;
+S2;Árbol de decisión;11;;;gini;3,0;5,0;;
+S2;Árbol de decisión;12;;;gini;3,0;10,0;;
+S2;Árbol de decisión;13;;;entropy;3,0;1,0;;
+S2;Árbol de decisión;14;;;entropy;5,0;5,0;;
+S2;Árbol de decisión;15;;;gini;5,0;10,0;;
+S2;Random Forest;1;;;;10,0;1,0;200,0;
+S2;Random Forest;2;;;;5,0;1,0;100,0;
+S2;Random Forest;3;;;;;1,0;100,0;
+S2;Random Forest;4;;;;;1,0;100,0;
+S2;Random Forest;5;;;;10,0;1,0;200,0;
+S2;Random Forest;6;;;;;1,0;200,0;
+S2;Random Forest;7;;;;;1,0;100,0;
+S2;Random Forest;8;;;;;1,0;200,0;
+S2;Random Forest;9;;;;10,0;1,0;200,0;
+S2;Random Forest;10;;;;5,0;1,0;200,0;
+S2;Random Forest;11;;;;10,0;1,0;100,0;
+S2;Random Forest;12;;;;;1,0;100,0;
+S2;Random Forest;13;;;;10,0;5,0;100,0;
+S2;Random Forest;14;;;;10,0;1,0;200,0;
+S2;Random Forest;15;;;;10,0;1,0;200,0;
+S2;Gradient Boosting;1;;;;1,0;;100,0;0,1
+S2;Gradient Boosting;2;;;;2,0;;50,0;0,1
+S2;Gradient Boosting;3;;;;1,0;;50,0;0,05
+S2;Gradient Boosting;4;;;;2,0;;100,0;0,1
+S2;Gradient Boosting;5;;;;2,0;;100,0;0,05
+S2;Gradient Boosting;6;;;;1,0;;50,0;0,05
+S2;Gradient Boosting;7;;;;1,0;;50,0;0,05
+S2;Gradient Boosting;8;;;;2,0;;50,0;0,05
+S2;Gradient Boosting;9;;;;1,0;;50,0;0,05
+S2;Gradient Boosting;10;;;;1,0;;50,0;0,05
+S2;Gradient Boosting;11;;;;2,0;;100,0;0,05
+S2;Gradient Boosting;12;;;;1,0;;50,0;0,05
+S2;Gradient Boosting;13;;;;3,0;;50,0;0,1
+S2;Gradient Boosting;14;;;;1,0;;50,0;0,05
+S2;Gradient Boosting;15;;;;1,0;;100,0;0,05
+S2;XGBoost;1;;;;3,0;;100,0;0,05
+S2;XGBoost;2;;;;2,0;;50,0;0,05
+S2;XGBoost;3;;;;2,0;;50,0;0,05
+S2;XGBoost;4;;;;6,0;;100,0;0,1
+S2;XGBoost;5;;;;3,0;;50,0;0,1
+S2;XGBoost;6;;;;6,0;;100,0;0,1
+S2;XGBoost;7;;;;2,0;;50,0;0,05
+S2;XGBoost;8;;;;6,0;;100,0;0,05
+S2;XGBoost;9;;;;2,0;;50,0;0,05
+S2;XGBoost;10;;;;2,0;;50,0;0,05
+S2;XGBoost;11;;;;2,0;;50,0;0,05
+S2;XGBoost;12;;;;3,0;;50,0;0,05
+S2;XGBoost;13;;;;3,0;;100,0;0,05
+S2;XGBoost;14;;;;2,0;;50,0;0,05
+S2;XGBoost;15;;;;2,0;;100,0;0,1

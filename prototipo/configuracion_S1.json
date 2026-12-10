@@ -1,0 +1,182 @@
+{
+    "escenario": "S1",
+    "momento_prediccion": "Tras la primera evaluación",
+    "version_python": "3.13.18",
+    "variables": [
+        "school",
+        "sex",
+        "age",
+        "address",
+        "famsize",
+        "Pstatus",
+        "Medu",
+        "Fedu",
+        "Mjob",
+        "Fjob",
+        "reason",
+        "guardian",
+        "traveltime",
+        "studytime",
+        "failures",
+        "schoolsup",
+        "famsup",
+        "paid",
+        "activities",
+        "nursery",
+        "higher",
+        "internet",
+        "romantic",
+        "famrel",
+        "freetime",
+        "goout",
+        "Dalc",
+        "Walc",
+        "health",
+        "G1"
+    ],
+    "modelo": "Regresión logística optimizada",
+    "hiperparametros": {
+        "clasificador__C": 0.1,
+        "clasificador__penalty": "l1"
+    },
+    "calibracion_adicional": false,
+    "umbral": 0.5,
+    "categorias_permitidas": {
+        "school": [
+            "GP",
+            "MS"
+        ],
+        "sex": [
+            "F",
+            "M"
+        ],
+        "address": [
+            "R",
+            "U"
+        ],
+        "famsize": [
+            "GT3",
+            "LE3"
+        ],
+        "Pstatus": [
+            "A",
+            "T"
+        ],
+        "Mjob": [
+            "at_home",
+            "health",
+            "other",
+            "services",
+            "teacher"
+        ],
+        "Fjob": [
+            "at_home",
+            "health",
+            "other",
+            "services",
+            "teacher"
+        ],
+        "reason": [
+            "course",
+            "home",
+            "other",
+            "reputation"
+        ],
+        "guardian": [
+            "father",
+            "mother",
+            "other"
+        ],
+        "schoolsup": [
+            "no",
+            "yes"
+        ],
+        "famsup": [
+            "no",
+            "yes"
+        ],
+        "paid": [
+            "no",
+            "yes"
+        ],
+        "activities": [
+            "no",
+            "yes"
+        ],
+        "nursery": [
+            "no",
+            "yes"
+        ],
+        "higher": [
+            "no",
+            "yes"
+        ],
+        "internet": [
+            "no",
+            "yes"
+        ],
+        "romantic": [
+            "no",
+            "yes"
+        ]
+    },
+    "validacion_numerica": {
+        "rangos_ordinales": {
+            "Medu": [
+                0,
+                4
+            ],
+            "Fedu": [
+                0,
+                4
+            ],
+            "traveltime": [
+                1,
+                4
+            ],
+            "studytime": [
+                1,
+                4
+            ],
+            "famrel": [
+                1,
+                5
+            ],
+            "freetime": [
+                1,
+                5
+            ],
+            "goout": [
+                1,
+                5
+            ],
+            "Dalc": [
+                1,
+                5
+            ],
+            "Walc": [
+                1,
+                5
+            ],
+            "health": [
+                1,
+                5
+            ]
+        },
+        "age": {
+            "minimo": 1,
+            "maximo": null,
+            "entero": true
+        },
+        "failures": {
+            "minimo": 0,
+            "maximo": 4,
+            "entero": true
+        },
+        "G1": {
+            "minimo": 0,
+            "maximo": 20,
+            "entero": false
+        }
+    }
+}
