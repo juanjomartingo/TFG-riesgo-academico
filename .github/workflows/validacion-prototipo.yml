@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: Recuperar repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Construir imagen Docker
         run: docker build -t tfg-riesgo-academico ./prototipo
