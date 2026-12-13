@@ -1,0 +1,61 @@
+name: Validación del prototipo
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'prototipo/**'
+      - '.github/workflows/validacion-prototipo.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validacion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Recuperar repositorio
+        uses: actions/checkout@v4
+
+      - name: Construir imagen Docker
+        run: docker build -t tfg-riesgo-academico ./prototipo
+
+      - name: Ejecutar pruebas automatizadas
+        run: |
+          docker run --rm \
+            -v "${{ github.workspace }}/prototipo:/pruebas:ro" \
+            tfg-riesgo-academico \
+            sh -c 'python -m venv --system-site-packages /tmp/venv &&
+            /tmp/venv/bin/python -m pip install -r /pruebas/requirements-dev.txt &&
+            /tmp/venv/bin/python -m pytest /pruebas/test_app.py -v -p no:cacheprovider'
+
+      - name: Iniciar contenedor
+        run: |
+          docker run -d \
+            --name prototipo-tfg \
+            -p 127.0.0.1:7860:7860 \
+            tfg-riesgo-academico
+
+      - name: Comprobar respuesta de Gradio
+        run: |
+          for intento in $(seq 1 30); do
+            if curl --fail --silent \
+              http://127.0.0.1:7860/ \
+              -o /tmp/respuesta.html; then
+              echo "Aplicación disponible correctamente."
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "La aplicación no responde."
+          exit 1
+
+      - name: Mostrar registros del contenedor
+        if: always()
+        run: docker logs prototipo-tfg || true
+
+      - name: Eliminar contenedor
+        if: always()
+        run: docker rm -f prototipo-tfg || true
