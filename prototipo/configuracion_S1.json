@@ -40,7 +40,7 @@
         "clasificador__penalty": "l1"
     },
     "calibracion_adicional": false,
-    "umbral": 0.5,
+    "umbral": 0.35,
     "categorias_permitidas": {
         "school": [
             "GP",
