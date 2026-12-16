@@ -1,2 +1,2 @@
-﻿;Recall;Precisión;FPR;F1;ROC-AUC;PR-AUC;Average Precision;Brier Score
-Regresión logística optimizada S1;69,2308;75,0;11,3208;72,0;93,3237;88,0552;88,2713;0,105
+﻿;Recall;Precisión;FPR;F1;F2;ROC-AUC;PR-AUC;Average Precision;Brier Score
+Regresión logística optimizada S1;92,3077;66,6667;22,6415;77,4194;85,7143;93,3237;88,0552;88,2713;0,105

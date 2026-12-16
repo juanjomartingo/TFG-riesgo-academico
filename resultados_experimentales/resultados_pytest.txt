@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content
+plugins: anyio-4.16.0, platformdirs-4.14.9, langsmith-0.16.6, typeguard-4.6.1
+collecting ... collected 28 items
+
+test_app.py::test_configuracion_modelo PASSED                            [  3%]
+test_app.py::test_creacion_interfaz PASSED                               [  7%]
+test_app.py::test_entrada_valida PASSED                                  [ 10%]
+test_app.py::test_campo_ausente PASSED                                   [ 14%]
+test_app.py::test_campo_vacio[None] PASSED                               [ 17%]
+test_app.py::test_campo_vacio[] PASSED                                   [ 21%]
+test_app.py::test_campo_vacio[   ] PASSED                                [ 25%]
+test_app.py::test_campo_vacio[nan] PASSED                                [ 28%]
+test_app.py::test_categoria_incorrecta PASSED                            [ 32%]
+test_app.py::test_valores_numericos_incorrectos[studytime-8] PASSED      [ 35%]
+test_app.py::test_valores_numericos_incorrectos[Medu--1] PASSED          [ 39%]
+test_app.py::test_valores_numericos_incorrectos[age-16.5] PASSED         [ 42%]
+test_app.py::test_valores_numericos_incorrectos[age-0] PASSED            [ 46%]
+test_app.py::test_valores_numericos_incorrectos[failures-5] PASSED       [ 50%]
+test_app.py::test_valores_numericos_incorrectos[G1--1] PASSED            [ 53%]
+test_app.py::test_valores_numericos_incorrectos[G1-25] PASSED            [ 57%]
+test_app.py::test_valores_numericos_incorrectos[G1-incorrecto] PASSED    [ 60%]
+test_app.py::test_valores_numericos_incorrectos[G1-inf] PASSED           [ 64%]
+test_app.py::test_valores_numericos_incorrectos[G1-True] PASSED          [ 67%]
+test_app.py::test_limites_validos_G1[0] PASSED                           [ 71%]
+test_app.py::test_limites_validos_G1[20] PASSED                          [ 75%]
+test_app.py::test_coherencia_prediccion[7] PASSED                        [ 78%]
+test_app.py::test_coherencia_prediccion[15] PASSED                       [ 82%]
+test_app.py::test_frontera_umbral[-0.0001-SIN ALERTA DE RIESGO ACAD\xc9MICO] PASSED [ 85%]
+test_app.py::test_frontera_umbral[0-ALERTA DE RIESGO ACAD\xc9MICO] PASSED [ 89%]
+test_app.py::test_frontera_umbral[0.0001-ALERTA DE RIESGO ACAD\xc9MICO] PASSED [ 92%]
+test_app.py::test_rechazo_entrada_incorrecta PASSED                      [ 96%]
+test_app.py::test_entrada_sin_modificaciones PASSED                      [100%]
+
+============================== 28 passed in 3.61s ==============================

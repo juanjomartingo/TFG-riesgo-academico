@@ -1,0 +1,4 @@
+﻿Contraste;Estudiantes;Ambos aciertan;Solo RL acierta;Solo GB acierta;Ambos fallan;Discordantes;p-valor
+General - umbral fijo;79;63;2;2;12;4;1,0
+General - umbral F2;79;55;10;2;12;12;0,03857421875
+Recall - umbral F2;26;24;0;2;0;2;0,5
