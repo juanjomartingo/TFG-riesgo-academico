@@ -60,4 +60,4 @@ El prototipo tiene carácter experimental y sus resultados son orientativos. No 
 
 ## Estado del proyecto
 
-Versión correspondiente al borrador 3 del Trabajo Fin de Grado, pendiente de revisión académica.
+TFG en desarrollo, pendiente de predepósito y defensa académica. Los resultados y funcionalidades pueden estar sujetos a modificaciones.
