@@ -1,0 +1,35 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+rootdir: /content/prototipo_predeposito
+plugins: langsmith-0.17.0, platformdirs-4.15.1, anyio-4.16.0, typeguard-4.7.0
+collecting ... collected 19 items
+
+test_app.py::PruebasPrototipo::test_ausentes 
+test_app.py::PruebasPrototipo::test_ausentes PASSED                      [  5%]
+test_app.py::PruebasPrototipo::test_campo_no_admitido PASSED             [ 10%]
+test_app.py::PruebasPrototipo::test_categorias_incorrectas 
+test_app.py::PruebasPrototipo::test_categorias_incorrectas PASSED        [ 15%]
+test_app.py::PruebasPrototipo::test_coherencia_prediccion PASSED         [ 21%]
+test_app.py::PruebasPrototipo::test_configuracion_modelo PASSED          [ 26%]
+test_app.py::PruebasPrototipo::test_creacion_interfaz PASSED             [ 31%]
+test_app.py::PruebasPrototipo::test_entrada_invalida_no_invoca_modelo PASSED [ 36%]
+test_app.py::PruebasPrototipo::test_entrada_sin_modificaciones PASSED    [ 42%]
+test_app.py::PruebasPrototipo::test_entrada_valida PASSED                [ 47%]
+test_app.py::PruebasPrototipo::test_explicacion_aditiva PASSED           [ 52%]
+test_app.py::PruebasPrototipo::test_frontera_umbral_y_redondeo 
+test_app.py::PruebasPrototipo::test_frontera_umbral_y_redondeo PASSED    [ 57%]
+test_app.py::PruebasPrototipo::test_fronteras_validas 
+test_app.py::PruebasPrototipo::test_fronteras_validas PASSED             [ 63%]
+test_app.py::PruebasPrototipo::test_invariancia_variables_ocultas PASSED [ 68%]
+test_app.py::PruebasPrototipo::test_numero_campos PASSED                 [ 73%]
+test_app.py::PruebasPrototipo::test_reconstruccion_orden PASSED          [ 78%]
+test_app.py::PruebasPrototipo::test_referencia_explicacion PASSED        [ 84%]
+test_app.py::PruebasPrototipo::test_todas_las_categorias_validas 
+test_app.py::PruebasPrototipo::test_todas_las_categorias_validas PASSED  [ 89%]
+test_app.py::PruebasPrototipo::test_vacios 
+test_app.py::PruebasPrototipo::test_vacios PASSED                        [ 94%]
+test_app.py::PruebasPrototipo::test_valores_numericos_incorrectos 
+test_app.py::PruebasPrototipo::test_valores_numericos_incorrectos PASSED [100%]
+
+==================== 19 passed, 49 subtests passed in 6.95s ====================
+

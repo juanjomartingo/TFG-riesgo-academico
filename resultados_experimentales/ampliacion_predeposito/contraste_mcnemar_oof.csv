@@ -1,0 +1,4 @@
+﻿Contraste;Estrategia;Estudiantes;Ambos aciertan;Solo RL acierta;Solo GB acierta;Ambos fallan;Discordantes;p-valor
+General;Fijo;316;246;16;13;41;29;0,711071103811264
+General;Ajustado;316;240;5;16;55;21;0,02660369873046875
+Sensibilidad;Ajustado;104;93;3;4;4;7;1,0

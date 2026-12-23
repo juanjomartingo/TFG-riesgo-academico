@@ -1,0 +1,106 @@
+﻿Escenario;Modelo;Partición;clasificador__C;clasificador__penalty
+S1;Solo G1;1;0,01;l2
+S1;Solo G1;2;0,01;l2
+S1;Solo G1;3;0,1;l1
+S1;Solo G1;4;0,1;l1
+S1;Solo G1;5;0,1;l1
+S1;Solo G1;6;0,01;l2
+S1;Solo G1;7;0,01;l2
+S1;Solo G1;8;0,01;l2
+S1;Solo G1;9;0,1;l1
+S1;Solo G1;10;0,1;l1
+S1;Solo G1;11;0,1;l1
+S1;Solo G1;12;0,1;l1
+S1;Solo G1;13;0,01;l2
+S1;Solo G1;14;0,1;l1
+S1;Solo G1;15;0,01;l2
+S1;Reducida;1;1,0;l2
+S1;Reducida;2;0,1;l2
+S1;Reducida;3;1,0;l1
+S1;Reducida;4;0,1;l1
+S1;Reducida;5;0,1;l1
+S1;Reducida;6;100,0;l2
+S1;Reducida;7;0,1;l1
+S1;Reducida;8;0,1;l1
+S1;Reducida;9;1,0;l2
+S1;Reducida;10;1,0;l1
+S1;Reducida;11;0,1;l2
+S1;Reducida;12;1,0;l1
+S1;Reducida;13;1,0;l1
+S1;Reducida;14;0,1;l1
+S1;Reducida;15;1,0;l1
+S1;Completa;1;0,1;l1
+S1;Completa;2;0,1;l1
+S1;Completa;3;0,1;l1
+S1;Completa;4;0,1;l1
+S1;Completa;5;0,1;l1
+S1;Completa;6;0,1;l1
+S1;Completa;7;0,1;l1
+S1;Completa;8;0,1;l1
+S1;Completa;9;1,0;l1
+S1;Completa;10;0,1;l1
+S1;Completa;11;0,1;l1
+S1;Completa;12;0,1;l1
+S1;Completa;13;0,1;l1
+S1;Completa;14;0,1;l1
+S1;Completa;15;0,1;l1
+S2;Solo G2;1;0,1;l1
+S2;Solo G2;2;0,1;l1
+S2;Solo G2;3;0,1;l1
+S2;Solo G2;4;0,1;l1
+S2;Solo G2;5;0,1;l1
+S2;Solo G2;6;0,1;l1
+S2;Solo G2;7;0,1;l1
+S2;Solo G2;8;0,1;l1
+S2;Solo G2;9;0,1;l1
+S2;Solo G2;10;0,1;l1
+S2;Solo G2;11;0,1;l1
+S2;Solo G2;12;0,1;l1
+S2;Solo G2;13;0,1;l1
+S2;Solo G2;14;0,1;l1
+S2;Solo G2;15;0,1;l1
+S2;Reducida;1;1,0;l1
+S2;Reducida;2;1,0;l1
+S2;Reducida;3;10,0;l1
+S2;Reducida;4;100,0;l1
+S2;Reducida;5;0,1;l1
+S2;Reducida;6;10,0;l2
+S2;Reducida;7;0,1;l1
+S2;Reducida;8;1,0;l1
+S2;Reducida;9;0,1;l1
+S2;Reducida;10;0,1;l1
+S2;Reducida;11;0,1;l1
+S2;Reducida;12;1,0;l1
+S2;Reducida;13;10,0;l1
+S2;Reducida;14;0,1;l1
+S2;Reducida;15;10,0;l2
+S2;Completa;1;1,0;l1
+S2;Completa;2;0,1;l1
+S2;Completa;3;0,1;l1
+S2;Completa;4;0,1;l1
+S2;Completa;5;0,1;l1
+S2;Completa;6;0,1;l1
+S2;Completa;7;0,1;l1
+S2;Completa;8;0,1;l1
+S2;Completa;9;0,1;l1
+S2;Completa;10;0,1;l1
+S2;Completa;11;0,1;l1
+S2;Completa;12;0,1;l1
+S2;Completa;13;10,0;l1
+S2;Completa;14;0,1;l1
+S2;Completa;15;0,1;l1
+S0;Completa;1;10,0;l2
+S0;Completa;2;10,0;l1
+S0;Completa;3;100,0;l2
+S0;Completa;4;10,0;l2
+S0;Completa;5;1,0;l2
+S0;Completa;6;1,0;l2
+S0;Completa;7;1,0;l2
+S0;Completa;8;1,0;l2
+S0;Completa;9;10,0;l1
+S0;Completa;10;0,1;l1
+S0;Completa;11;100,0;l1
+S0;Completa;12;10,0;l2
+S0;Completa;13;10,0;l1
+S0;Completa;14;10,0;l2
+S0;Completa;15;1,0;l2

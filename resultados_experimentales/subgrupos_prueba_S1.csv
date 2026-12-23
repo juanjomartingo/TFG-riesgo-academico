@@ -1,4 +1,4 @@
-Variable;Grupo;Estudiantes;VN;FP;FN;VP;Recall (%);FPR (%)
+﻿Variable;Grupo;Estudiantes;VN;FP;FN;VP;Recall (%);FPR (%)
 Sexo;F;43;21;5;2;15;88,2353;19,2308
 Sexo;M;36;20;7;0;9;100,0;25,9259
 Apoyo educativo;no;68;37;10;2;19;90,4762;21,2766
