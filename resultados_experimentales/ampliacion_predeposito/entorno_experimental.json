@@ -1,0 +1,26 @@
+{
+    "Fecha UTC": "2026-12-23T18:43:11.537080+00:00",
+    "Python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "Dependencias": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.16.3",
+        "matplotlib": "3.10.0",
+        "joblib": "1.6.0",
+        "xgboost": "3.4.1",
+        "gradio": "6.33.1",
+        "pytest": "9.2.0"
+    },
+    "SHA256 dataset": "e47f9ee225e1ee6e69b7564e6dac7123e80b8486677fe111f351964cef5dec80",
+    "Semilla": 42,
+    "Estudiantes": 395,
+    "Entrenamiento": 316,
+    "Prueba": 79,
+    "Particiones externas": 15,
+    "Hiperparámetros S1": {
+        "clasificador__C": 0.1,
+        "clasificador__penalty": "l1"
+    },
+    "Umbral final S1": 0.35
+}

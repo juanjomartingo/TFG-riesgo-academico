@@ -1,6 +1,4 @@
-*
-!Dockerfile
-!requirements.txt
-!app.py
-!modelo_riesgo_S1.joblib
-!configuracion_S1.json
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
