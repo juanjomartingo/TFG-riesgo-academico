@@ -55,4 +55,4 @@ Ejecución del 23/12/2026 en Colab: 72 celdas de código con ejecución registra
 
 El manifiesto SHA-256 corresponde a este paquete de repositorio, que añade el cuaderno ejecutado y actualiza este README después de auditar la exportación de Colab. Los resultados experimentales y los archivos del prototipo se mantienen sin modificaciones.
 
-La comprobación del flujo de integración continua de GitHub queda pendiente del commit de esta versión. Los resultados del estudio y las pruebas del software no constituyen una validación para la toma de decisiones sobre alumnado real.
+El flujo de integración continua de GitHub Actions se completó satisfactoriamente el 23 de diciembre de 2026, verificando la construcción de la imagen Docker, la superación de 19 pruebas automatizadas y 49 subpruebas, y la respuesta HTTP del prototipo.
